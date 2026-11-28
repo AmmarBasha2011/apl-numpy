@@ -1,6 +1,6 @@
 # مكتبة numpy للغة APL
 
-كلمات عربية للغة APL تلف numpy, numpy.char, numpy.core.multiarray, numpy.ctypeslib, numpy.dtypes, numpy.exceptions, numpy.f2py, numpy.f2py.auxfuncs, numpy.f2py.capi_maps, numpy.f2py.cb_rules, numpy.f2py.cfuncs, numpy.f2py.common_rules, numpy.f2py.crackfortran, numpy.f2py.diagnose, numpy.f2py.f2py2e, numpy.f2py.f90mod_rules, numpy.f2py.func2subr, numpy.f2py.rules, numpy.f2py.symbolic, numpy.f2py.use_rules, numpy.fft, numpy.lib, numpy.lib.array_utils, numpy.lib.format, numpy.lib.introspect, numpy.lib.mixins, numpy.lib.npyio, numpy.lib.recfunctions, numpy.lib.scimath, numpy.lib.stride_tricks, numpy.lib.user_array, numpy.linalg, numpy.linalg.lapack_lite, numpy.ma, numpy.ma.core, numpy.ma.extras, numpy.ma.mrecords, numpy.ma.testutils, numpy.matlib, numpy.matrixlib, numpy.polynomial, numpy.polynomial.chebyshev, numpy.polynomial.hermite, numpy.polynomial.hermite_e, numpy.polynomial.laguerre, numpy.polynomial.legendre, numpy.polynomial.polynomial, numpy.polynomial.polyutils, numpy.random, numpy.random.bit_generator, numpy.rec, numpy.typing, numpy.typing.mypy_plugin, numpy.version.
+كلمات عربية للغة APL تلف numpy.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها numpy، numpy.char، numpy.core.multiarray، numpy.ctypeslib، numpy.dtypes، numpy.exceptions، numpy.f2py، numpy.f2py.auxfuncs، numpy.f2py.capi_maps، numpy.f2py.cb_rules، numpy.f2py.cfuncs، numpy.f2py.common_rules، numpy.f2py.crackfortran، numpy.f2py.diagnose، numpy.f2py.f2py2e، numpy.f2py.f90mod_rules، numpy.f2py.func2subr، numpy.f2py.rules، numpy.f2py.symbolic، numpy.f2py.use_rules، numpy.fft، numpy.lib، numpy.lib.array_utils، numpy.lib.format، numpy.lib.introspect، numpy.lib.mixins، numpy.lib.npyio، numpy.lib.recfunctions، numpy.lib.scimath، numpy.lib.stride_tricks، numpy.lib.user_array، numpy.linalg، numpy.linalg.lapack_lite، numpy.ma، numpy.ma.core، numpy.ma.extras، numpy.ma.mrecords، numpy.ma.testutils، numpy.matlib، numpy.matrixlib، numpy.polynomial، numpy.polynomial.chebyshev، numpy.polynomial.hermite، numpy.polynomial.hermite_e، numpy.polynomial.laguerre، numpy.polynomial.legendre، numpy.polynomial.polynomial، numpy.polynomial.polyutils، numpy.random، numpy.random.bit_generator، numpy.rec، numpy.typing، numpy.typing.mypy_plugin، numpy.version، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها numpy، فلازم تكون متسطبة:
 
 ```
-pip install numpy numpy.char numpy.core.multiarray numpy.ctypeslib numpy.dtypes numpy.exceptions numpy.f2py numpy.f2py.auxfuncs numpy.f2py.capi_maps numpy.f2py.cb_rules numpy.f2py.cfuncs numpy.f2py.common_rules numpy.f2py.crackfortran numpy.f2py.diagnose numpy.f2py.f2py2e numpy.f2py.f90mod_rules numpy.f2py.func2subr numpy.f2py.rules numpy.f2py.symbolic numpy.f2py.use_rules numpy.fft numpy.lib numpy.lib.array_utils numpy.lib.format numpy.lib.introspect numpy.lib.mixins numpy.lib.npyio numpy.lib.recfunctions numpy.lib.scimath numpy.lib.stride_tricks numpy.lib.user_array numpy.linalg numpy.linalg.lapack_lite numpy.ma numpy.ma.core numpy.ma.extras numpy.ma.mrecords numpy.ma.testutils numpy.matlib numpy.matrixlib numpy.polynomial numpy.polynomial.chebyshev numpy.polynomial.hermite numpy.polynomial.hermite_e numpy.polynomial.laguerre numpy.polynomial.legendre numpy.polynomial.polynomial numpy.polynomial.polyutils numpy.random numpy.random.bit_generator numpy.rec numpy.typing numpy.typing.mypy_plugin numpy.version
+pip install numpy
 ```
 
 ## الكلمات اللي بتضيفها
@@ -1954,4 +1954,4 @@ pip install numpy numpy.char numpy.core.multiarray numpy.ctypeslib numpy.dtypes 
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي numpy، numpy.char، numpy.core.multiarray، numpy.ctypeslib، numpy.dtypes، numpy.exceptions، numpy.f2py، numpy.f2py.auxfuncs، numpy.f2py.capi_maps، numpy.f2py.cb_rules، numpy.f2py.cfuncs، numpy.f2py.common_rules، numpy.f2py.crackfortran، numpy.f2py.diagnose، numpy.f2py.f2py2e، numpy.f2py.f90mod_rules، numpy.f2py.func2subr، numpy.f2py.rules، numpy.f2py.symbolic، numpy.f2py.use_rules، numpy.fft، numpy.lib، numpy.lib.array_utils، numpy.lib.format، numpy.lib.introspect، numpy.lib.mixins، numpy.lib.npyio، numpy.lib.recfunctions، numpy.lib.scimath، numpy.lib.stride_tricks، numpy.lib.user_array، numpy.linalg، numpy.linalg.lapack_lite، numpy.ma، numpy.ma.core، numpy.ma.extras، numpy.ma.mrecords، numpy.ma.testutils، numpy.matlib، numpy.matrixlib، numpy.polynomial، numpy.polynomial.chebyshev، numpy.polynomial.hermite، numpy.polynomial.hermite_e، numpy.polynomial.laguerre، numpy.polynomial.legendre، numpy.polynomial.polynomial، numpy.polynomial.polyutils، numpy.random، numpy.random.bit_generator، numpy.rec، numpy.typing، numpy.typing.mypy_plugin، numpy.version، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي numpy، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
